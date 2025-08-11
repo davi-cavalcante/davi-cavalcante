@@ -95,7 +95,7 @@ When I’m not coding, I’m probably exploring new tech, organizing my next pro
 <br/>
 <br/>
 
-### 📊 Estatísticas
+### 📊 Statistics
 
 <p>
   <img
